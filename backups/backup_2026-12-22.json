@@ -1,0 +1,1421 @@
+{
+  "exportedAt": "2026-12-22T05:18:49.444228+00:00",
+  "entries": [
+    {
+      "persona": "Miki",
+      "turno": "mattina",
+      "oraInizio": "",
+      "oraFine": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "data": "2026-07-12",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "note": "",
+      "id": "060XLHENkrnsVe4tNeGJ"
+    },
+    {
+      "note": "",
+      "excludeFromStats": true,
+      "turno": "pomeriggio",
+      "oraFine": "",
+      "oraInizio": "",
+      "data": "2026-07-08",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "persona": "Maria Cristina",
+      "id": "4RwCYws7rnYRSBec0eXb"
+    },
+    {
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "data": "2026-07-07",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "oraFine": "",
+      "note": "",
+      "turno": "pomeriggio",
+      "oraInizio": "",
+      "excludeFromStats": true,
+      "persona": "Ire",
+      "id": "5C65ODMWWeqQnrMXOn7S"
+    },
+    {
+      "data": "2026-07-08",
+      "oraFine": "",
+      "excludeFromStats": true,
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "note": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "turno": "mattina",
+      "oraInizio": "",
+      "persona": "Cami",
+      "id": "5aczYx4QsGwF2QqMEsMs"
+    },
+    {
+      "turno": "mattina",
+      "persona": "Sofia",
+      "data": "2026-07-08",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "note": "",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "oraFine": "",
+      "oraInizio": "",
+      "excludeFromStats": true,
+      "id": "7COxMGr5FRmSewpCeZoU"
+    },
+    {
+      "persona": "Marco P.",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "turno": "mattina",
+      "oraFine": "",
+      "data": "2026-07-09",
+      "note": "",
+      "oraInizio": "",
+      "excludeFromStats": true,
+      "id": "7x7g6VGO9tQbJT3UQA8F"
+    },
+    {
+      "turno": "pomeriggio",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "oraFine": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "oraInizio": "",
+      "excludeFromStats": true,
+      "data": "2026-07-06",
+      "persona": "Luisa",
+      "note": "",
+      "id": "8cnmrzXLVF2vlIGPxYKG"
+    },
+    {
+      "note": "",
+      "turno": "pomeriggio",
+      "oraInizio": "",
+      "oraFine": "",
+      "data": "2026-07-11",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "persona": "Betta",
+      "id": "9YANq2aXV1N4iEBsO5sN"
+    },
+    {
+      "oraInizio": "",
+      "excludeFromStats": true,
+      "oraFine": "",
+      "data": "2026-07-12",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "turno": "mattina",
+      "note": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "persona": "Agata",
+      "id": "9vQWIJyeJ0315zkSjGhH"
+    },
+    {
+      "oraFine": "",
+      "oraInizio": "",
+      "excludeFromStats": true,
+      "data": "2026-07-10",
+      "persona": "Chiara",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "turno": "mattina",
+      "note": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "id": "A4Am8m6fAdg8BcJMuYUL"
+    },
+    {
+      "note": "",
+      "turno": "pomeriggio",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "persona": "Isa",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "data": "2026-07-08",
+      "oraInizio": "",
+      "oraFine": "",
+      "excludeFromStats": true,
+      "id": "ApRNRV7rIYMXmu834uYE"
+    },
+    {
+      "excludeFromStats": true,
+      "oraInizio": "",
+      "persona": "Sonia",
+      "note": "",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "turno": "mattina",
+      "data": "2026-07-07",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "oraFine": "",
+      "id": "BSH8SNT3fzFXRapxnmRB"
+    },
+    {
+      "excludeFromStats": true,
+      "oraFine": "",
+      "oraInizio": "",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "note": "",
+      "persona": "Alberto",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "data": "2026-07-06",
+      "turno": "pomeriggio",
+      "id": "EVA7PGE03hTanAVx44hY"
+    },
+    {
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "turno": "pomeriggio",
+      "data": "2026-07-12",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "oraFine": "",
+      "note": "",
+      "persona": "Laura T.",
+      "oraInizio": "",
+      "id": "Ejsgfq9NleMqUAcPlmsC"
+    },
+    {
+      "oraFine": "",
+      "turno": "pomeriggio",
+      "data": "2026-07-07",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "note": "",
+      "excludeFromStats": true,
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "persona": "Giuly",
+      "oraInizio": "",
+      "id": "ExQQPyhrCScehO2zxThr"
+    },
+    {
+      "excludeFromStats": true,
+      "createdAt": "2026-07-10T13:36:05Z",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "persona": "Annie",
+      "note": "",
+      "data": "2026-07-12",
+      "oraInizio": "",
+      "oraFine": "",
+      "turno": "pomeriggio",
+      "id": "FUxnObNPKAqMwzLFJCxQ"
+    },
+    {
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "oraFine": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "persona": "Beppe",
+      "note": "",
+      "data": "2026-07-09",
+      "turno": "mattina",
+      "oraInizio": "",
+      "id": "I1mp4b81XQXfI3UEFv2H"
+    },
+    {
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "persona": "Estyy",
+      "turno": "mattina",
+      "note": "",
+      "excludeFromStats": true,
+      "oraFine": "",
+      "data": "2026-07-09",
+      "oraInizio": "",
+      "id": "ICJBS0pLGG8IgoTqe2MT"
+    },
+    {
+      "oraFine": "",
+      "turno": "pomeriggio",
+      "data": "2026-07-07",
+      "excludeFromStats": true,
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "note": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "persona": "Sonia",
+      "oraInizio": "",
+      "id": "IjSwhb912h98MOMeKqJl"
+    },
+    {
+      "excludeFromStats": true,
+      "oraFine": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "data": "2026-07-10",
+      "oraInizio": "",
+      "persona": "Sofi",
+      "turno": "pomeriggio",
+      "note": "",
+      "id": "IzPXzv55lWLnSUmAMOpB"
+    },
+    {
+      "oraFine": "",
+      "data": "2026-07-08",
+      "turno": "pomeriggio",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "note": "",
+      "oraInizio": "",
+      "persona": "Celeste",
+      "id": "JRGIMdqcgpSd7g7yDDrL"
+    },
+    {
+      "excludeFromStats": true,
+      "note": "",
+      "oraFine": "",
+      "oraInizio": "",
+      "data": "2026-07-07",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "turno": "pomeriggio",
+      "persona": "Sabina",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "id": "L4o5d3kH29bfMzxmdsB9"
+    },
+    {
+      "persona": "Cris8",
+      "oraInizio": "",
+      "excludeFromStats": true,
+      "data": "2026-07-10",
+      "oraFine": "",
+      "turno": "mattina",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "note": "",
+      "id": "M1dAU4OODNyUgicTnIqm"
+    },
+    {
+      "oraInizio": "",
+      "oraFine": "",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "data": "2026-07-09",
+      "turno": "pomeriggio",
+      "note": "",
+      "excludeFromStats": true,
+      "persona": "Rosita",
+      "id": "MJ8qOER9B5MGYcI3Zv4X"
+    },
+    {
+      "oraInizio": "",
+      "note": "2 ore",
+      "oraFine": "",
+      "excludeFromStats": true,
+      "data": "2026-07-07",
+      "turno": "mattina",
+      "persona": "Beppe",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "id": "MLmGnnnUhNHLv3aTwHuH"
+    },
+    {
+      "persona": "Erikey",
+      "oraInizio": "",
+      "turno": "pomeriggio",
+      "oraFine": "",
+      "note": "",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "data": "2026-07-07",
+      "excludeFromStats": true,
+      "id": "McBnzcHiqClnhzMpVphn"
+    },
+    {
+      "persona": "Bea",
+      "excludeFromStats": true,
+      "turno": "mattina",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "data": "2026-07-11",
+      "oraFine": "",
+      "oraInizio": "",
+      "note": "",
+      "id": "ObR7urwb08Zxx7MdobPc"
+    },
+    {
+      "turno": "pomeriggio",
+      "data": "2026-07-08",
+      "note": "",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "oraFine": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "oraInizio": "",
+      "persona": "Anna",
+      "excludeFromStats": true,
+      "id": "Oto1Eolr9ukIOq2oW9z3"
+    },
+    {
+      "createdAt": "2026-07-10T13:36:05Z",
+      "turno": "pomeriggio",
+      "data": "2026-07-06",
+      "persona": "Costi",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "note": "",
+      "excludeFromStats": true,
+      "oraFine": "",
+      "oraInizio": "",
+      "id": "R3t31BBryAQupl1gjyq9"
+    },
+    {
+      "persona": "Fabio",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "turno": "mattina",
+      "oraFine": "",
+      "note": "",
+      "oraInizio": "",
+      "data": "2026-07-06",
+      "id": "RW62CJgvdaAPyrJ0HdrV"
+    },
+    {
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "oraFine": "",
+      "note": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "data": "2026-07-12",
+      "persona": "Monica",
+      "excludeFromStats": true,
+      "turno": "mattina",
+      "oraInizio": "",
+      "id": "RkMM3Nyg5QKiBxPbw6He"
+    },
+    {
+      "excludeFromStats": true,
+      "oraInizio": "",
+      "persona": "Laura",
+      "turno": "pomeriggio",
+      "data": "2026-07-11",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "oraFine": "",
+      "note": "",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "id": "SR666uGWPW5G3OTJy6JT"
+    },
+    {
+      "oraFine": "",
+      "data": "2026-07-10",
+      "excludeFromStats": true,
+      "note": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "turno": "mattina",
+      "oraInizio": "",
+      "persona": "Corinne",
+      "id": "T1Py1IAiFcOPLx9LoqF4"
+    },
+    {
+      "note": "",
+      "excludeFromStats": true,
+      "oraInizio": "",
+      "oraFine": "",
+      "data": "2026-07-06",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "turno": "mattina",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "persona": "Alice A.",
+      "id": "UNhGi6BjqtiZBnfgEPD5"
+    },
+    {
+      "data": "2026-07-10",
+      "oraFine": "",
+      "note": "",
+      "oraInizio": "",
+      "excludeFromStats": true,
+      "turno": "pomeriggio",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "persona": "Elops",
+      "id": "VAgcXNBGdn9fcHUqGTwc"
+    },
+    {
+      "excludeFromStats": true,
+      "persona": "Michela M.",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "oraInizio": "",
+      "note": "",
+      "oraFine": "",
+      "data": "2026-07-11",
+      "turno": "mattina",
+      "id": "VilzwwE3tultf5XH8rxw"
+    },
+    {
+      "oraInizio": "",
+      "oraFine": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "note": "",
+      "data": "2026-07-09",
+      "persona": "Loren",
+      "excludeFromStats": true,
+      "turno": "mattina",
+      "id": "VuN1EN1nDn4Yox7UD0bZ"
+    },
+    {
+      "oraFine": "",
+      "excludeFromStats": true,
+      "oraInizio": "",
+      "turno": "mattina",
+      "persona": "Rosalba",
+      "data": "2026-07-11",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "note": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "id": "XPGmgaYAi4yD807LrOw9"
+    },
+    {
+      "createdAt": "2026-07-10T13:36:05Z",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "oraFine": "",
+      "note": "2 ore, fino alle 17",
+      "persona": "Rosalba",
+      "oraInizio": "",
+      "turno": "pomeriggio",
+      "excludeFromStats": true,
+      "data": "2026-07-11",
+      "id": "YWl8quGuijkVsCyy234i"
+    },
+    {
+      "note": "",
+      "data": "2026-07-08",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "persona": "Sabri",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "oraInizio": "",
+      "turno": "mattina",
+      "excludeFromStats": true,
+      "oraFine": "",
+      "id": "ZZ0HB1jb6hiYV4AhW5AQ"
+    },
+    {
+      "note": "",
+      "excludeFromStats": true,
+      "oraInizio": "",
+      "data": "2026-07-10",
+      "persona": "Marco P.",
+      "turno": "mattina",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "oraFine": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "id": "ZqtHHJFKNgFjB7JtiBsq"
+    },
+    {
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "oraFine": "",
+      "persona": "Cristina",
+      "note": "",
+      "data": "2026-07-08",
+      "oraInizio": "",
+      "excludeFromStats": true,
+      "turno": "pomeriggio",
+      "id": "a5NOhhpmHidW1pXCwj6f"
+    },
+    {
+      "note": "",
+      "excludeFromStats": true,
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "oraFine": "",
+      "data": "2026-07-09",
+      "oraInizio": "",
+      "turno": "pomeriggio",
+      "persona": "Chiara",
+      "id": "ag2ubSPQFnVgDN60TXiB"
+    },
+    {
+      "excludeFromStats": true,
+      "data": "2026-07-12",
+      "persona": "Laura T.",
+      "note": "",
+      "oraInizio": "",
+      "turno": "mattina",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "oraFine": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "id": "cKAvnG4uxswKoueFGR99"
+    },
+    {
+      "excludeFromStats": true,
+      "oraInizio": "",
+      "oraFine": "",
+      "turno": "mattina",
+      "data": "2026-07-11",
+      "persona": "Marco C.",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "note": "",
+      "id": "cfKKHAnhXu1I10I2taKP"
+    },
+    {
+      "data": "2026-07-10",
+      "excludeFromStats": true,
+      "turno": "pomeriggio",
+      "oraFine": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "note": "Fino alle 18",
+      "oraInizio": "",
+      "persona": "Anna T.",
+      "id": "cjxnHfnTTmZLcV5iUt3S"
+    },
+    {
+      "note": "",
+      "oraFine": "",
+      "turno": "mattina",
+      "excludeFromStats": true,
+      "createdAt": "2026-07-10T13:36:05Z",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "data": "2026-07-08",
+      "oraInizio": "",
+      "persona": "Beppe",
+      "id": "cxEVmPW5itPO0bk3bj6I"
+    },
+    {
+      "oraFine": "",
+      "oraInizio": "",
+      "note": "",
+      "turno": "pomeriggio",
+      "data": "2026-07-12",
+      "persona": "Valeria",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "id": "dEUd9UXP3gzQxiDSBTos"
+    },
+    {
+      "oraFine": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "oraInizio": "",
+      "note": "",
+      "persona": "Miki",
+      "turno": "pomeriggio",
+      "data": "2026-07-12",
+      "id": "dz58E8hzZYpMwLy7YJ3S"
+    },
+    {
+      "oraInizio": "",
+      "note": "Dalle 16",
+      "oraFine": "",
+      "data": "2026-07-09",
+      "turno": "pomeriggio",
+      "excludeFromStats": true,
+      "createdAt": "2026-07-10T13:36:05Z",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "persona": "Anna T.",
+      "id": "eFMnBAl11ZSTLj1LVl3n"
+    },
+    {
+      "createdAt": "2026-07-10T13:36:05Z",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "oraFine": "",
+      "turno": "mattina",
+      "note": "",
+      "excludeFromStats": true,
+      "persona": "Cinzia",
+      "oraInizio": "",
+      "data": "2026-07-08",
+      "id": "esO3tIfosIJGsxZHylNr"
+    },
+    {
+      "oraInizio": "",
+      "note": "",
+      "excludeFromStats": true,
+      "data": "2026-07-06",
+      "persona": "Luciana",
+      "turno": "mattina",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "oraFine": "",
+      "id": "eszlYmjpXqbpfdIrUlRu"
+    },
+    {
+      "turno": "mattina",
+      "oraInizio": "",
+      "data": "2026-07-08",
+      "note": "",
+      "oraFine": "",
+      "excludeFromStats": true,
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "persona": "Marco P.",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "id": "ev3crz3weGms7ZPIqHcZ"
+    },
+    {
+      "note": "Fino alle 16",
+      "turno": "pomeriggio",
+      "excludeFromStats": true,
+      "data": "2026-07-07",
+      "persona": "Miki",
+      "oraInizio": "",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "oraFine": "",
+      "id": "fQZElZ5JrbQxIkm3LY7b"
+    },
+    {
+      "note": "",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "turno": "pomeriggio",
+      "oraFine": "",
+      "excludeFromStats": true,
+      "data": "2026-07-12",
+      "persona": "Melissa",
+      "oraInizio": "",
+      "id": "hiFhTIfrXZjdY6sOUMgh"
+    },
+    {
+      "persona": "Loredana",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "turno": "pomeriggio",
+      "excludeFromStats": true,
+      "createdAt": "2026-07-10T13:36:05Z",
+      "oraInizio": "",
+      "data": "2026-07-07",
+      "note": "Fino alle 16",
+      "oraFine": "",
+      "id": "i9FPJjetzlDbwrS7oPhB"
+    },
+    {
+      "data": "2026-07-08",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "oraFine": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "note": "",
+      "turno": "mattina",
+      "persona": "Anna T.",
+      "oraInizio": "",
+      "id": "kFAep9qPsXnHyk7q8nMx"
+    },
+    {
+      "turno": "mattina",
+      "data": "2026-07-07",
+      "oraFine": "",
+      "oraInizio": "",
+      "note": "Qualche ora",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "persona": "Erikey",
+      "id": "kbTC7xr3FjVM2vfy3fMw"
+    },
+    {
+      "persona": "Miki",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "turno": "pomeriggio",
+      "excludeFromStats": true,
+      "data": "2026-07-09",
+      "oraFine": "",
+      "note": "1 ora",
+      "oraInizio": "",
+      "id": "ky8cGYsdomWEHO0YLGly"
+    },
+    {
+      "data": "2026-07-08",
+      "note": "",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "persona": "Sonia",
+      "turno": "pomeriggio",
+      "oraInizio": "",
+      "oraFine": "",
+      "excludeFromStats": true,
+      "id": "kyhgfz7Od8Ycv13MPQnD"
+    },
+    {
+      "oraInizio": "",
+      "note": "",
+      "turno": "mattina",
+      "data": "2026-07-10",
+      "persona": "Carolina",
+      "excludeFromStats": true,
+      "oraFine": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "id": "mPgAPqL2cNYJgpb5cmAY"
+    },
+    {
+      "excludeFromStats": true,
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "turno": "pomeriggio",
+      "oraFine": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "oraInizio": "",
+      "data": "2026-07-07",
+      "note": "",
+      "persona": "Martina",
+      "id": "mXItXSQA9XQHuiMTcX6T"
+    },
+    {
+      "oraFine": "",
+      "oraInizio": "",
+      "excludeFromStats": true,
+      "data": "2026-07-06",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "persona": "Anna T.",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "turno": "mattina",
+      "note": "",
+      "id": "n0BZnZ7EyXmaWCIE8Qk0"
+    },
+    {
+      "note": "",
+      "oraInizio": "",
+      "persona": "Miki",
+      "data": "2026-07-11",
+      "oraFine": "",
+      "turno": "pomeriggio",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "id": "q6G27JoflKuk6U0ZtPit"
+    },
+    {
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "oraFine": "",
+      "excludeFromStats": true,
+      "turno": "mattina",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "note": "",
+      "oraInizio": "",
+      "persona": "Erica",
+      "data": "2026-07-11",
+      "id": "s9Q018EUqJ9Wk6GTaAo1"
+    },
+    {
+      "data": "2026-07-06",
+      "turno": "pomeriggio",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "oraFine": "",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "note": "",
+      "excludeFromStats": true,
+      "oraInizio": "",
+      "persona": "Rosita",
+      "id": "tE4cSYYR146Zwqrz8umo"
+    },
+    {
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "createdAt": "2026-07-10T13:36:05Z",
+      "data": "2026-07-07",
+      "note": "",
+      "oraFine": "",
+      "excludeFromStats": true,
+      "turno": "mattina",
+      "oraInizio": "",
+      "persona": "Ivano",
+      "id": "uPTNKbOWs49wP11i9Dvu"
+    },
+    {
+      "oraInizio": "",
+      "note": "",
+      "persona": "Camilla F.",
+      "data": "2026-07-08",
+      "oraFine": "",
+      "turno": "pomeriggio",
+      "excludeFromStats": true,
+      "createdAt": "2026-07-10T13:36:05Z",
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "id": "y3UTNSlT1FVW0X51uHON"
+    },
+    {
+      "createdAt": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "updatedAt": "2026-07-10T13:36:05Z",
+      "persona": "Erikey",
+      "data": "2026-07-10",
+      "oraInizio": "",
+      "turno": "pomeriggio",
+      "oraFine": "",
+      "note": "",
+      "id": "zQa2TQyGNADDQaCFsSZo"
+    }
+  ],
+  "log": [
+    {
+      "timestamp": "2026-07-10T13:36:05Z",
+      "dettagli": "Cristina — 🌇 Pomeriggio (14:00–18:00) — Mer 8 Luglio 2026",
+      "excludeFromStats": true,
+      "azione": "creazione",
+      "persona": "Cristina",
+      "id": "0CzeaX8n96t9jQ3c9MlQ"
+    },
+    {
+      "dettagli": "Chiara — 🌅 Mattina (09:00–13:00) — Ven 10 Luglio 2026",
+      "persona": "Chiara",
+      "azione": "creazione",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "id": "0rb8XaePBx5Jm5kaLo0h"
+    },
+    {
+      "dettagli": "Miki — 🌇 Pomeriggio (14:00–18:00) — Sab 11 Luglio 2026",
+      "excludeFromStats": true,
+      "persona": "Miki",
+      "azione": "creazione",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "id": "1Dbu4BBWmaSwTPdn7ywH"
+    },
+    {
+      "persona": "Annie",
+      "dettagli": "Annie — 🌇 Pomeriggio (14:00–18:00) — Dom 12 Luglio 2026",
+      "azione": "creazione",
+      "excludeFromStats": true,
+      "timestamp": "2026-07-10T13:36:05Z",
+      "id": "1HOH4Gj3Gz0MtUow5Py7"
+    },
+    {
+      "azione": "creazione",
+      "persona": "Sabri",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "dettagli": "Sabri — 🌅 Mattina (09:00–13:00) — Mer 8 Luglio 2026",
+      "excludeFromStats": true,
+      "id": "2znSjMZoF4zep8UAx4tu"
+    },
+    {
+      "timestamp": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "persona": "Laura T.",
+      "azione": "creazione",
+      "dettagli": "Laura T. — 🌇 Pomeriggio (14:00–18:00) — Dom 12 Luglio 2026",
+      "id": "3d7JuKMef2O0E6mbZEh6"
+    },
+    {
+      "persona": "Rosalba",
+      "azione": "creazione",
+      "dettagli": "Rosalba — 🌇 Pomeriggio (14:00–18:00) — Sab 11 Luglio 2026",
+      "excludeFromStats": true,
+      "timestamp": "2026-07-10T13:36:05Z",
+      "id": "4Vi2q0aDzQJN79bM4Fr5"
+    },
+    {
+      "excludeFromStats": true,
+      "timestamp": "2026-07-10T13:36:05Z",
+      "azione": "creazione",
+      "persona": "Alice A.",
+      "dettagli": "Alice A. — 🌅 Mattina (09:00–13:00) — Lun 6 Luglio 2026",
+      "id": "5ZNGC3Nv2E8Tht3wYWR2"
+    },
+    {
+      "timestamp": "2026-07-10T13:36:05Z",
+      "dettagli": "Corinne — 🌅 Mattina (09:00–13:00) — Ven 10 Luglio 2026",
+      "persona": "Corinne",
+      "azione": "creazione",
+      "excludeFromStats": true,
+      "id": "6278dRkuC1VrY53J8j6T"
+    },
+    {
+      "persona": "Marco P.",
+      "excludeFromStats": true,
+      "dettagli": "Marco P. — 🌅 Mattina (09:00–13:00) — Gio 9 Luglio 2026",
+      "azione": "creazione",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "id": "63B8sKEKWANY4BIvZdHt"
+    },
+    {
+      "dettagli": "Miki — 🌅 Mattina (09:00–13:00) — Dom 12 Luglio 2026",
+      "azione": "creazione",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "persona": "Miki",
+      "excludeFromStats": true,
+      "id": "CC3etTBivIXHrpKPTcFM"
+    },
+    {
+      "azione": "creazione",
+      "dettagli": "Marco P. — 🌅 Mattina (09:00–13:00) — Ven 10 Luglio 2026",
+      "persona": "Marco P.",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "id": "D7aFYqxZ8WK105wgSOGQ"
+    },
+    {
+      "dettagli": "Bea — 🌅 Mattina (09:00–13:00) — Sab 11 Luglio 2026",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "persona": "Bea",
+      "excludeFromStats": true,
+      "azione": "creazione",
+      "id": "EbQY2nbHt0kBMDgXuieX"
+    },
+    {
+      "dettagli": "Beppe — 🌅 Mattina (09:00–13:00) — Gio 9 Luglio 2026",
+      "excludeFromStats": true,
+      "persona": "Beppe",
+      "azione": "creazione",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "id": "EntJKzk10H8ZVx3diIJw"
+    },
+    {
+      "azione": "creazione",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "dettagli": "Celeste — 🌇 Pomeriggio (14:00–18:00) — Mer 8 Luglio 2026",
+      "excludeFromStats": true,
+      "persona": "Celeste",
+      "id": "Etwh4wjqVHBjluNyr5dh"
+    },
+    {
+      "timestamp": "2026-07-10T13:36:05Z",
+      "dettagli": "Monica — 🌅 Mattina (09:00–13:00) — Dom 12 Luglio 2026",
+      "persona": "Monica",
+      "excludeFromStats": true,
+      "azione": "creazione",
+      "id": "GRFu2A2wJozuhLLKWKYC"
+    },
+    {
+      "dettagli": "Agata — 🌅 Mattina (09:00–13:00) — Dom 12 Luglio 2026",
+      "persona": "Agata",
+      "excludeFromStats": true,
+      "timestamp": "2026-07-10T13:36:05Z",
+      "azione": "creazione",
+      "id": "GZXbOQXfuLxFpnFhmsiL"
+    },
+    {
+      "timestamp": "2026-07-10T13:36:05Z",
+      "azione": "creazione",
+      "excludeFromStats": true,
+      "dettagli": "Sonia — 🌇 Pomeriggio (14:00–18:00) — Mar 7 Luglio 2026",
+      "persona": "Sonia",
+      "id": "GpRf5ldX98iSfrfaThW3"
+    },
+    {
+      "persona": "Maria Cristina",
+      "excludeFromStats": true,
+      "timestamp": "2026-07-10T13:36:05Z",
+      "dettagli": "Maria Cristina — 🌇 Pomeriggio (14:00–18:00) — Mer 8 Luglio 2026",
+      "azione": "creazione",
+      "id": "I7sXcmkWOxdKcaKXgGqI"
+    },
+    {
+      "azione": "creazione",
+      "excludeFromStats": true,
+      "persona": "Anna T.",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "dettagli": "Anna T. — 🌅 Mattina (09:00–13:00) — Mer 8 Luglio 2026",
+      "id": "IaqjKie2LsETYuudF2o6"
+    },
+    {
+      "dettagli": "Beppe — 🌅 Mattina (09:00–13:00) — Mer 8 Luglio 2026",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "persona": "Beppe",
+      "excludeFromStats": true,
+      "azione": "creazione",
+      "id": "Mal8WsCAizEbE6oqEFcD"
+    },
+    {
+      "timestamp": "2026-07-10T13:36:05Z",
+      "azione": "creazione",
+      "excludeFromStats": true,
+      "persona": "Anna T.",
+      "dettagli": "Anna T. — 🌇 Pomeriggio (14:00–18:00) — Gio 9 Luglio 2026",
+      "id": "Mt9wm3PbHNThXG6ulhd9"
+    },
+    {
+      "azione": "creazione",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "dettagli": "Anna T. — 🌇 Pomeriggio (14:00–18:00) — Ven 10 Luglio 2026",
+      "persona": "Anna T.",
+      "excludeFromStats": true,
+      "id": "Nar7EPJo7kBtsADhGHnS"
+    },
+    {
+      "persona": "Anna Bianchi",
+      "entryId": "Qf48Bjl08BsVS2Nt4LHM",
+      "dettagli": "Anna Bianchi — 🌅 Mattina (09:00–13:00) — Ven 10 Luglio 2026",
+      "azione": "creazione",
+      "excludeFromStats": true,
+      "timestamp": "2026-07-10T13:43:50.675Z",
+      "id": "NpwGsAi9g1rFg9umHceT"
+    },
+    {
+      "dettagli": "Laura T. — 🌅 Mattina (09:00–13:00) — Dom 12 Luglio 2026",
+      "persona": "Laura T.",
+      "azione": "creazione",
+      "excludeFromStats": true,
+      "timestamp": "2026-07-10T13:36:05Z",
+      "id": "O3lfgkfkdC80rigZOnna"
+    },
+    {
+      "excludeFromStats": true,
+      "persona": "Cris8",
+      "dettagli": "Cris8 — 🌅 Mattina (09:00–13:00) — Ven 10 Luglio 2026",
+      "azione": "creazione",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "id": "OnhnYWTugiPTMpbbgHnP"
+    },
+    {
+      "excludeFromStats": true,
+      "azione": "creazione",
+      "persona": "Sonia",
+      "dettagli": "Sonia — 🌅 Mattina (09:00–13:00) — Mar 7 Luglio 2026",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "id": "Owsr89QUkIiYH4bVp8gN"
+    },
+    {
+      "persona": "Luisa",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "azione": "creazione",
+      "dettagli": "Luisa — 🌇 Pomeriggio (14:00–18:00) — Lun 6 Luglio 2026",
+      "id": "PwKHYgvnwKGdvIpbuqFW"
+    },
+    {
+      "timestamp": "2026-07-10T13:36:05Z",
+      "azione": "creazione",
+      "dettagli": "Loren — 🌅 Mattina (09:00–13:00) — Gio 9 Luglio 2026",
+      "excludeFromStats": true,
+      "persona": "Loren",
+      "id": "QK7KdKmo2rnM7CG5ZEHi"
+    },
+    {
+      "dettagli": "Martina — 🌇 Pomeriggio (14:00–18:00) — Mar 7 Luglio 2026",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "azione": "creazione",
+      "persona": "Martina",
+      "excludeFromStats": true,
+      "id": "ROe92mXDSlMjjnJVvAXx"
+    },
+    {
+      "dettagli": "Rosalba — 🌅 Mattina (09:00–13:00) — Sab 11 Luglio 2026",
+      "azione": "creazione",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "persona": "Rosalba",
+      "id": "RwpbHQYoQpCjejPxsAVn"
+    },
+    {
+      "dettagli": "Alberto — 🌇 Pomeriggio (14:00–18:00) — Lun 6 Luglio 2026",
+      "persona": "Alberto",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "azione": "creazione",
+      "id": "SKx0lANcwzD6dBD1lgrh"
+    },
+    {
+      "excludeFromStats": true,
+      "timestamp": "2026-07-10T13:47:29.912Z",
+      "dettagli": "Anna Bianchi — 🌅 Mattina (09:00–13:00) — Ven 10 Luglio 2026",
+      "azione": "eliminazione",
+      "entryId": "Qf48Bjl08BsVS2Nt4LHM",
+      "persona": "Anna Bianchi",
+      "id": "SQwfSs35Z7uEutBUBl8R"
+    },
+    {
+      "dettagli": "Carolina — 🌅 Mattina (09:00–13:00) — Ven 10 Luglio 2026",
+      "excludeFromStats": true,
+      "azione": "creazione",
+      "persona": "Carolina",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "id": "T9zjcINWuuTSq7QDptZF"
+    },
+    {
+      "dettagli": "Rosita — 🌇 Pomeriggio (14:00–18:00) — Lun 6 Luglio 2026",
+      "excludeFromStats": true,
+      "azione": "creazione",
+      "persona": "Rosita",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "id": "VvHjOjDd95LbpPtSb3H7"
+    },
+    {
+      "dettagli": "Sonia — 🌇 Pomeriggio (14:00–18:00) — Mer 8 Luglio 2026",
+      "persona": "Sonia",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "azione": "creazione",
+      "id": "W1FBAhrAzn3XqRtyy8JU"
+    },
+    {
+      "persona": "Betta",
+      "azione": "creazione",
+      "excludeFromStats": true,
+      "timestamp": "2026-07-10T13:36:05Z",
+      "dettagli": "Betta — 🌇 Pomeriggio (14:00–18:00) — Sab 11 Luglio 2026",
+      "id": "Wh4fmUJl1VN49SnOxJzC"
+    },
+    {
+      "azione": "creazione",
+      "excludeFromStats": true,
+      "persona": "Costi",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "dettagli": "Costi — 🌇 Pomeriggio (14:00–18:00) — Lun 6 Luglio 2026",
+      "id": "Y2KEG1ELdRuhTDZz1I5w"
+    },
+    {
+      "azione": "creazione",
+      "excludeFromStats": true,
+      "dettagli": "Erikey — 🌇 Pomeriggio (14:00–18:00) — Mar 7 Luglio 2026",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "persona": "Erikey",
+      "id": "YmRcwHOzixmB78esKY7p"
+    },
+    {
+      "dettagli": "Valeria — 🌇 Pomeriggio (14:00–18:00) — Dom 12 Luglio 2026",
+      "azione": "creazione",
+      "persona": "Valeria",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "id": "aSPg7SDWOiNLhnnL9Hw6"
+    },
+    {
+      "azione": "creazione",
+      "persona": "Erica",
+      "dettagli": "Erica — 🌅 Mattina (09:00–13:00) — Sab 11 Luglio 2026",
+      "excludeFromStats": true,
+      "timestamp": "2026-07-10T13:36:05Z",
+      "id": "abqslzaKHGWexZNgZtmv"
+    },
+    {
+      "persona": "Beppe",
+      "dettagli": "Beppe — 🌅 Mattina (09:00–13:00) — Mar 7 Luglio 2026",
+      "excludeFromStats": true,
+      "timestamp": "2026-07-10T13:36:05Z",
+      "azione": "creazione",
+      "id": "astGb1UZafW1DwaThTyp"
+    },
+    {
+      "excludeFromStats": true,
+      "azione": "creazione",
+      "persona": "Sabina",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "dettagli": "Sabina — 🌇 Pomeriggio (14:00–18:00) — Mar 7 Luglio 2026",
+      "id": "bIsJx5h7lONxcAPdFNj0"
+    },
+    {
+      "dettagli": "Sofia — 🌅 Mattina (09:00–13:00) — Mer 8 Luglio 2026",
+      "persona": "Sofia",
+      "excludeFromStats": true,
+      "azione": "creazione",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "id": "baEELgPbrbuWCpqjgbPA"
+    },
+    {
+      "persona": "Giuly",
+      "excludeFromStats": true,
+      "azione": "creazione",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "dettagli": "Giuly — 🌇 Pomeriggio (14:00–18:00) — Mar 7 Luglio 2026",
+      "id": "dxa8nwKDCNkjVpn2DIUT"
+    },
+    {
+      "excludeFromStats": true,
+      "dettagli": "Marco C. — 🌅 Mattina (09:00–13:00) — Sab 11 Luglio 2026",
+      "persona": "Marco C.",
+      "azione": "creazione",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "id": "fONbJW6ICPXDAfKNb8FF"
+    },
+    {
+      "persona": "Sofi",
+      "excludeFromStats": true,
+      "timestamp": "2026-07-10T13:36:05Z",
+      "azione": "creazione",
+      "dettagli": "Sofi — 🌇 Pomeriggio (14:00–18:00) — Ven 10 Luglio 2026",
+      "id": "gzop6me4dpimzF73nCve"
+    },
+    {
+      "excludeFromStats": true,
+      "azione": "creazione",
+      "persona": "Isa",
+      "dettagli": "Isa — 🌇 Pomeriggio (14:00–18:00) — Mer 8 Luglio 2026",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "id": "hn01o4E5L5iGV0wWSOC0"
+    },
+    {
+      "timestamp": "2026-07-10T13:36:05Z",
+      "persona": "Anna",
+      "azione": "creazione",
+      "dettagli": "Anna — 🌇 Pomeriggio (14:00–18:00) — Mer 8 Luglio 2026",
+      "excludeFromStats": true,
+      "id": "iKOsquvapqCYvU3jiJen"
+    },
+    {
+      "excludeFromStats": true,
+      "azione": "creazione",
+      "persona": "Miki",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "dettagli": "Miki — 🌇 Pomeriggio (14:00–18:00) — Gio 9 Luglio 2026",
+      "id": "kGGIPuZC7NCxjTa6TAvg"
+    },
+    {
+      "excludeFromStats": true,
+      "dettagli": "Erikey — 🌅 Mattina (09:00–13:00) — Mar 7 Luglio 2026",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "persona": "Erikey",
+      "azione": "creazione",
+      "id": "kPG1Sjy1b8GdQ8uM844k"
+    },
+    {
+      "timestamp": "2026-07-10T13:36:05Z",
+      "persona": "Fabio",
+      "azione": "creazione",
+      "excludeFromStats": true,
+      "dettagli": "Fabio — 🌅 Mattina (09:00–13:00) — Lun 6 Luglio 2026",
+      "id": "kbEgGBMMQPdP43kF80RW"
+    },
+    {
+      "timestamp": "2026-07-10T13:36:05Z",
+      "persona": "Miki",
+      "dettagli": "Miki — 🌇 Pomeriggio (14:00–18:00) — Mar 7 Luglio 2026",
+      "excludeFromStats": true,
+      "azione": "creazione",
+      "id": "muiQsoQeFpRoWIWOHp2r"
+    },
+    {
+      "dettagli": "Laura — 🌇 Pomeriggio (14:00–18:00) — Sab 11 Luglio 2026",
+      "excludeFromStats": true,
+      "timestamp": "2026-07-10T13:36:05Z",
+      "persona": "Laura",
+      "azione": "creazione",
+      "id": "o2mCnywYJ7pbtN8PQJUE"
+    },
+    {
+      "dettagli": "Erikey — 🌇 Pomeriggio (14:00–18:00) — Ven 10 Luglio 2026",
+      "persona": "Erikey",
+      "excludeFromStats": true,
+      "azione": "creazione",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "id": "oCxmHUmsagJDLRWM6KPS"
+    },
+    {
+      "timestamp": "2026-07-10T13:53:08.634Z",
+      "dettagli": "Anna Bianchi — 🌇 Pomeriggio (14:00–18:00) — Ven 10 Luglio 2026",
+      "persona": "Anna Bianchi",
+      "entryId": "kzIxX8EyUyP5nnEV1kbQ",
+      "azione": "creazione",
+      "id": "oYe13Tj2wBoiUwDCAFae"
+    },
+    {
+      "dettagli": "Ivano — 🌅 Mattina (09:00–13:00) — Mar 7 Luglio 2026",
+      "excludeFromStats": true,
+      "persona": "Ivano",
+      "azione": "creazione",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "id": "ow4upTTonjqNtkRsRUpo"
+    },
+    {
+      "azione": "creazione",
+      "persona": "Miki",
+      "dettagli": "Miki — 🌇 Pomeriggio (14:00–18:00) — Dom 12 Luglio 2026",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "id": "pCplrHckxcMzWV2Nlp9r"
+    },
+    {
+      "persona": "Ire",
+      "excludeFromStats": true,
+      "timestamp": "2026-07-10T13:36:05Z",
+      "dettagli": "Ire — 🌇 Pomeriggio (14:00–18:00) — Mar 7 Luglio 2026",
+      "azione": "creazione",
+      "id": "pjoJS6nWoFU7hRmayLWn"
+    },
+    {
+      "azione": "creazione",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "dettagli": "Camilla F. — 🌇 Pomeriggio (14:00–18:00) — Mer 8 Luglio 2026",
+      "persona": "Camilla F.",
+      "excludeFromStats": true,
+      "id": "rMEYy6tgomOSreaUzty4"
+    },
+    {
+      "excludeFromStats": true,
+      "persona": "Cinzia",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "dettagli": "Cinzia — 🌅 Mattina (09:00–13:00) — Mer 8 Luglio 2026",
+      "azione": "creazione",
+      "id": "siVtAjSwAl5JEysa2e6C"
+    },
+    {
+      "azione": "creazione",
+      "dettagli": "Estyy — 🌅 Mattina (09:00–13:00) — Gio 9 Luglio 2026",
+      "persona": "Estyy",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "id": "tod7SbSZGEgrMHKdDgWe"
+    },
+    {
+      "azione": "creazione",
+      "dettagli": "Cami — 🌅 Mattina (09:00–13:00) — Mer 8 Luglio 2026",
+      "excludeFromStats": true,
+      "timestamp": "2026-07-10T13:36:05Z",
+      "persona": "Cami",
+      "id": "tra265u4rwBovJsHhFFl"
+    },
+    {
+      "dettagli": "Michela M. — 🌅 Mattina (09:00–13:00) — Sab 11 Luglio 2026",
+      "azione": "creazione",
+      "excludeFromStats": true,
+      "timestamp": "2026-07-10T13:36:05Z",
+      "persona": "Michela M.",
+      "id": "twXoqTBIyrc0G6oNtxGY"
+    },
+    {
+      "azione": "creazione",
+      "persona": "Elops",
+      "dettagli": "Elops — 🌇 Pomeriggio (14:00–18:00) — Ven 10 Luglio 2026",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "id": "uD1ok1QCnFwlgC7MSrQh"
+    },
+    {
+      "dettagli": "Melissa — 🌇 Pomeriggio (14:00–18:00) — Dom 12 Luglio 2026",
+      "excludeFromStats": true,
+      "azione": "creazione",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "persona": "Melissa",
+      "id": "wJ1sEtrr3hjFpUpSKvlq"
+    },
+    {
+      "dettagli": "Loredana — 🌇 Pomeriggio (14:00–18:00) — Mar 7 Luglio 2026",
+      "excludeFromStats": true,
+      "timestamp": "2026-07-10T13:36:05Z",
+      "persona": "Loredana",
+      "azione": "creazione",
+      "id": "wxfNCRIUee6d7IiGFCz7"
+    },
+    {
+      "persona": "Chiara",
+      "timestamp": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "azione": "creazione",
+      "dettagli": "Chiara — 🌇 Pomeriggio (14:00–18:00) — Gio 9 Luglio 2026",
+      "id": "xNcD9gCqoSA1HmNAAXVg"
+    },
+    {
+      "dettagli": "Rosita — 🌇 Pomeriggio (14:00–18:00) — Gio 9 Luglio 2026",
+      "azione": "creazione",
+      "persona": "Rosita",
+      "excludeFromStats": true,
+      "timestamp": "2026-07-10T13:36:05Z",
+      "id": "xOUCl7MOSxsxVDTZp4ok"
+    },
+    {
+      "timestamp": "2026-07-10T13:36:05Z",
+      "excludeFromStats": true,
+      "azione": "creazione",
+      "persona": "Luciana",
+      "dettagli": "Luciana — 🌅 Mattina (09:00–13:00) — Lun 6 Luglio 2026",
+      "id": "xcs5oTFfNRr1cpEYBnZf"
+    },
+    {
+      "azione": "creazione",
+      "dettagli": "Marco P. — 🌅 Mattina (09:00–13:00) — Mer 8 Luglio 2026",
+      "excludeFromStats": true,
+      "timestamp": "2026-07-10T13:36:05Z",
+      "persona": "Marco P.",
+      "id": "xpsiuUw3xz7avdA5zyqC"
+    },
+    {
+      "azione": "creazione",
+      "excludeFromStats": true,
+      "timestamp": "2026-07-10T13:36:05Z",
+      "persona": "Anna T.",
+      "dettagli": "Anna T. — 🌅 Mattina (09:00–13:00) — Lun 6 Luglio 2026",
+      "id": "yX1HhfZMSRBeeOKSj0T0"
+    },
+    {
+      "timestamp": "2026-07-10T13:55:47.137Z",
+      "azione": "eliminazione",
+      "dettagli": "Anna Bianchi — 🌇 Pomeriggio (14:00–18:00) — Ven 10 Luglio 2026",
+      "entryId": "kzIxX8EyUyP5nnEV1kbQ",
+      "persona": "Anna Bianchi",
+      "id": "z4q1XRe5bX8NxWBIZaxv"
+    }
+  ]
+}
